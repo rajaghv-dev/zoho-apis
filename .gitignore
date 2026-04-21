@@ -1,0 +1,17 @@
+# Credentials — never commit these
+.env
+.tokens/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+
+# Virtual env (already present as .zoho-apis/)
+.zoho-apis/
+venv/
+.venv/
